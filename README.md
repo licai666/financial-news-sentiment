@@ -21,6 +21,7 @@
 
 ## 文件
 
+- data/headlines.csv — 416 条真实标题原文与情绪分（标的、发布时间、标题、来源、得分）
 - fetch_news.py — 新闻采集
 - sentiment_backtest.py — 情绪打分与混合回测
 - sentiment_results.md — 运行结果记录
